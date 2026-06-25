@@ -42,3 +42,5 @@ You can't reliably beat the market with free, public signals — by the time you
 
 ---
 Built by Lee Davis · [Build & Bank](https://buildandbank-ai.netlify.app) — proof, not hype. MIT licensed.
+
+**More of my work:** [vault-x](https://github.com/leegoldmd-beep/vault-x) (AI business-ops platform) · [ai-content-pipeline](https://github.com/leegoldmd-beep/ai-content-pipeline) · [all repos](https://github.com/leegoldmd-beep)
